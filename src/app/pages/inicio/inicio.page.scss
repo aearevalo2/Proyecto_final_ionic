@@ -1,0 +1,27 @@
+.hero {
+  text-align: center;
+  margin-top: 2rem;
+
+  h1 {
+    font-size: 2rem;
+    font-weight: bold;
+  }
+
+  p {
+    color: #666;
+    margin-bottom: 1rem;
+  }
+}
+
+.services {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .services {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
